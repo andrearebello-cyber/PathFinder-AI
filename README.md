@@ -205,10 +205,8 @@ pathfinder-ai/
 
 ## 📹 Demo Video
 
-A full-HD 1080p demo video is generated and included in this repository:
-- **Local File:** [`demo_video.mp4`](./demo_video.mp4) *(1920x1080 @ 30 FPS, 31 MB, 56-second product walkthrough)*
 - **Mandatory Hackathon Submission Link:**
-  > **[Google Drive Demo Video Link: https://drive.google.com/file/d/your-demo-video-id/view]** *(Upload `demo_video.mp4` to your Google Drive and replace with your shared link before submission)*
+  > **Google Drive Demo Video Link: https://drive.google.com/drive/folders/1x-WTkJJUJm-9XdY29akPm5gE_HUpJ5Cr?usp=sharing** *
 
 ### 🎙️ Demo Video Scene Breakdown
 1. **0:00 - 0:04** — Project Mission & Tech Stack Architecture Overview
