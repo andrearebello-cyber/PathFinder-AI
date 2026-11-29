@@ -57,9 +57,11 @@ coverage.xml
 # ── Node / Frontend ────────────────────────────────────────────────────────
 node_modules/
 frontend/node_modules/
-frontend/dist/
 frontend/.vite/
 dist/
+!frontend/dist/
+!frontend/dist/**
+# frontend/dist/ is intentionally committed so cloud deployments (Render/Docker) have prebuilt assets
 
 # Logs & Package Managers
 npm-debug.log*
