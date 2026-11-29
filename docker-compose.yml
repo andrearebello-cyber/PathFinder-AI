@@ -1,0 +1,13 @@
+services:
+  pathfinder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pathfinder-ai
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
+    restart: unless-stopped
